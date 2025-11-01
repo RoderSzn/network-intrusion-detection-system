@@ -1,0 +1,64 @@
+{
+    "random_forest": {
+        "accuracy": 0.595,
+        "classification_report": {
+            "0": {
+                "precision": 0.595,
+                "recall": 1.0,
+                "f1-score": 0.7460815047021944,
+                "support": 119.0
+            },
+            "1": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 19.0
+            },
+            "2": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 10.0
+            },
+            "3": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 22.0
+            },
+            "4": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 19.0
+            },
+            "5": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 11.0
+            },
+            "accuracy": 0.595,
+            "macro avg": {
+                "precision": 0.09916666666666667,
+                "recall": 0.16666666666666666,
+                "f1-score": 0.12434691745036573,
+                "support": 200.0
+            },
+            "weighted avg": {
+                "precision": 0.354025,
+                "recall": 0.595,
+                "f1-score": 0.44391849529780564,
+                "support": 200.0
+            }
+        }
+    },
+    "neural_network": {
+        "accuracy": 0.5950000286102295,
+        "loss": 1.5169316530227661
+    },
+    "lstm": {
+        "accuracy": 0.5968586206436157,
+        "loss": 1.3228548765182495
+    }
+}
